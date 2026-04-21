@@ -1,0 +1,33 @@
+{% extends 'master/base.html' %}
+
+{% block title_block %}
+    Class Room
+{% endblock title_block %}
+
+{% block content %}
+    Class  <table class="table">
+  <thead>
+    <tr>
+      <th scope="col"> Room Number</th>
+      <th scope="col">Capacity</th>
+      <th scope="col">Building</th>
+    </tr>
+  </thead>
+  <tbody>
+    
+    {% for class in class_data %}
+          <tr>
+      
+      <td>{{class.room_num}}</td>
+      <td>{{class.capacity}}</td>
+      <td>{{class.building}}</td>
+    
+    </tr>
+    {% endfor %}
+        
+  
+    
+  </tbody>
+</table>
+{% endblock content %}
+    

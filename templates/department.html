@@ -1,0 +1,33 @@
+{% extends 'master/base.html' %}
+
+{% block title_block %}
+    Department
+{% endblock title_block %}
+
+{% block content %}
+     <table class="table">
+  <thead>
+    <tr>
+      <th scope="col">Name</th>
+      <th scope="col">Head</th>
+      <th scope="col">Office Number</th>
+    </tr>
+  </thead>
+  <tbody>
+    
+    {% for department in department_data %}
+    <tr>
+      
+      <td>{{department.name}}</td>
+      <td>{{department.head}}</td>
+      <td>{{department.office_num}}</td>
+    
+    </tr>
+    {% endfor %}
+        
+  
+    
+  </tbody>
+</table>
+{% endblock content %}
+    

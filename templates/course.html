@@ -1,0 +1,33 @@
+{% extends 'master/base.html' %}
+
+{% block title_block %}
+    Course
+{% endblock title_block %}
+
+{% block content %}
+     <table class="table">
+  <thead>
+    <tr>
+      <th scope="col">Title</th>
+      <th scope="col">Code</th>
+      <th scope="col">Credit</th>
+    </tr>
+  </thead>
+  <tbody>
+    
+    {% for course in course_data %}
+    <tr>
+      
+      <td>{{course.title}}</td>
+      <td>{{course.code}}</td>
+      <td>{{course.credit}}</td>
+    
+    </tr>
+    {% endfor %}
+        
+  
+    
+  </tbody>
+</table>
+{% endblock content %}
+    
